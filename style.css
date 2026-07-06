@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+section.hero h1 {
+    font-size: 48px;
+}
+
+footer {
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    section.hero h1 {
+        font-size: 28px;
+    }
+}
